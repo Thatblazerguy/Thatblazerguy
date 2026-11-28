@@ -12,11 +12,11 @@
 
 ```ts
 const rahul = {
-  studying:   "Computer Science @ Ramaiah Institute of Technology",
-  builds:     ["simulators", "sports analytics", "local-first AI", "full-stack products"],
+  studying:   "CS @ Ramaiah Institute of Technology",
+  builds:     ["simulators", "sports analytics", "local-first AI"],
   obsessions: ["cricket", "Formula 1", "clean data models"],
-  principle:  "Start from a real problem. Compute the numbers. Ship something people can use.",
-  currently:  "teaching MeetingScribe to tell speakers apart, offline",
+  principle:  "Real problem in, computed numbers out",
+  currently:  "teaching MeetingScribe to tell speakers apart",
 } as const;
 ```
 
