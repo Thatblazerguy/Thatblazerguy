@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Rahul Rajkumar. I build simulators, sports analytics and AI that runs on your own machine">
+<title>Rahul Rajkumar. I build simulators, sports analytics and AI that runs on your own machine</title>
+<style>
+  .sans { font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Geist Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  /* static on purpose: some viewers freeze SVGs on their first frame */
+</style>
+
+<rect width="1200" height="440" rx="20" fill="#0B0D14"/><rect x=".5" y=".5" width="1199" height="439" rx="19.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/>
+<g class="in">
+  <text x="64" y="92" class="sans" font-size="14" fill="#7A8296">Bengaluru · Computer science at Ramaiah Institute of Technology</text>
+  <text x="60" y="184" class="sans" font-size="72" font-weight="500" letter-spacing="-2.2" fill="#EEF0F5">Rahul</text>
+  <text x="60" y="260" class="sans" font-size="72" font-weight="500" letter-spacing="-2.2" fill="#EEF0F5">Rajkumar</text>
+  <text x="64" y="312" class="sans" font-size="19" fill="#A3A9B8">I build simulators, sports analytics and AI</text>
+  <text x="64" y="340" class="sans" font-size="19" fill="#A3A9B8">that runs on your own machine</text>
+  <text x="64" y="384" class="mono" font-size="13" fill="#7A8296">Cricket · Formula 1 · Local-first AI · Full stack</text>
+</g>
+
+<rect x="704" y="56" width="440" height="328" rx="16" fill="#11141C"/>
+<rect x="704.5" y="56.5" width="439" height="327" rx="15.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/>
+<text x="732" y="90" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Builds</text>
+<text x="1116" y="90" text-anchor="end" class="sans" font-size="13" fill="#7A8296">Best figure</text>
+<line x1="704" y1="108.5" x2="1144" y2="108.5" stroke="#EEF0F5" stroke-opacity=".08"/>
+<g class="in" ><rect x="716" y="116" width="416" height="44" rx="8" fill="#1A1E28"/><line x1="724" y1="116.5" x2="1124" y2="116.5" stroke="#fff" stroke-opacity=".10"/><text x="740" y="143" text-anchor="middle" class="mono" font-size="14" fill="#A3A9B8">1</text><rect x="760" y="128" width="3" height="20" rx="1.5" fill="#34D399"/><text x="776" y="143" class="sans" font-size="15" font-weight="500" fill="#EEF0F5">MeetingScribe</text><text x="1116" y="143" text-anchor="end" class="mono" font-size="14" fill="#A3A9B8">0 cloud calls</text></g><g class="in" ><text x="740" y="191" text-anchor="middle" class="mono" font-size="14" fill="#A3A9B8">2</text><rect x="760" y="176" width="3" height="20" rx="1.5" fill="#FB923C"/><text x="776" y="191" class="sans" font-size="15" font-weight="500" fill="#EEF0F5">Cricket PI</text><text x="1116" y="191" text-anchor="end" class="mono" font-size="14" fill="#A3A9B8">23,000+ matches</text></g><g class="in" ><text x="740" y="239" text-anchor="middle" class="mono" font-size="14" fill="#A3A9B8">3</text><rect x="760" y="224" width="3" height="20" rx="1.5" fill="#E5484D"/><text x="776" y="239" class="sans" font-size="15" font-weight="500" fill="#EEF0F5">F1P</text><rect x="968" y="228" width="12" height="12" rx="3" fill="#A855F7"/><text x="1116" y="239" text-anchor="end" class="mono" font-size="14" fill="#A3A9B8">0.174 regret</text></g><g class="in" ><text x="740" y="287" text-anchor="middle" class="mono" font-size="14" fill="#A3A9B8">4</text><rect x="760" y="272" width="3" height="20" rx="1.5" fill="#38BDF8"/><text x="776" y="287" class="sans" font-size="15" font-weight="500" fill="#EEF0F5">TripWise</text><text x="1116" y="287" text-anchor="end" class="mono" font-size="14" fill="#A3A9B8">300 places</text></g><g class="in" ><text x="740" y="335" text-anchor="middle" class="mono" font-size="14" fill="#A3A9B8">5</text><rect x="760" y="320" width="3" height="20" rx="1.5" fill="#A78BFA"/><text x="776" y="335" class="sans" font-size="15" font-weight="500" fill="#EEF0F5">VentureScope</text><text x="1116" y="335" text-anchor="end" class="mono" font-size="14" fill="#A3A9B8">5 modules</text></g>
+
+</svg>

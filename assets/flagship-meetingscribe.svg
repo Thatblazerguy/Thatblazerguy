@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-label="MeetingScribe: offline meeting minutes">
+<title>MeetingScribe: offline meeting minutes</title>
+<style>
+  .sans { font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Geist Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  /* static on purpose: some viewers freeze SVGs on their first frame */
+</style>
+
+<rect width="1200" height="408" rx="20" fill="#11141C"/><rect x=".5" y=".5" width="1199" height="407" rx="19.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/>
+<g class="in">
+  <text x="56" y="76" class="sans" font-size="14" fill="#7A8296">Flagship · private repository</text>
+  <text x="54" y="132" class="sans" font-size="44" font-weight="500" letter-spacing="-1.3" fill="#EEF0F5">MeetingScribe</text>
+  <text x="56" y="176" class="sans" font-size="17" fill="#A3A9B8">Meeting minutes that never leave your laptop.</text>
+  <text x="56" y="204" class="sans" font-size="17" fill="#A3A9B8">Speak into the mic or drop in a recording, and get</text>
+  <text x="56" y="232" class="sans" font-size="17" fill="#A3A9B8">formal, editable minutes back.</text>
+  <text x="54" y="304" class="mono" font-size="48" font-weight="500" fill="#EEF0F5">0</text>
+  <text x="96" y="290" class="sans" font-size="14" fill="#A3A9B8">cloud calls</text>
+  <text x="96" y="310" class="sans" font-size="14" fill="#7A8296">169 tests · desktop, web and CLI</text>
+  <line x1="56" y1="336.5" x2="600" y2="336.5" stroke="#EEF0F5" stroke-opacity=".08"/>
+  <text x="56" y="368" class="mono" font-size="12" fill="#7A8296">Python · faster-whisper · SpeechBrain · spaCy · Ollama · Electron</text>
+</g>
+<line x1="672" y1="76" x2="672" y2="332" stroke="#34D399" stroke-opacity=".35" stroke-width="1.5"/>
+<g class="in" ><rect x="696" y="48" width="456" height="56" rx="10" fill="#1A1E28"/><rect x="696.5" y="48.5" width="455" height="55" rx="9.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/><circle cx="672" cy="76" r="4" fill="#11141C" stroke="#34D399" stroke-width="1.5"/><text x="716" y="72" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Audio in</text><text x="716" y="91" class="mono" font-size="12" fill="#7A8296">live mic or a recording up to 2 h</text><text x="1132" y="81" text-anchor="end" class="mono" font-size="12" fill="#7A8296">01</text></g><g class="in" ><rect x="696" y="112" width="456" height="56" rx="10" fill="#1A1E28"/><rect x="696.5" y="112.5" width="455" height="55" rx="9.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/><circle cx="672" cy="140" r="4" fill="#11141C" stroke="#34D399" stroke-width="1.5"/><text x="716" y="136" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Transcription</text><text x="716" y="155" class="mono" font-size="12" fill="#7A8296">faster-whisper large-v3, word timestamps</text><text x="1132" y="145" text-anchor="end" class="mono" font-size="12" fill="#7A8296">02</text></g><g class="in" ><rect x="696" y="176" width="456" height="56" rx="10" fill="#1A1E28"/><rect x="696.5" y="176.5" width="455" height="55" rx="9.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/><circle cx="672" cy="204" r="4" fill="#11141C" stroke="#34D399" stroke-width="1.5"/><text x="716" y="200" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Speaker diarization</text><text x="716" y="219" class="mono" font-size="12" fill="#7A8296">VAD, ECAPA-TDNN embeddings, Viterbi</text><text x="1132" y="209" text-anchor="end" class="mono" font-size="12" fill="#7A8296">03</text></g><g class="in" ><rect x="696" y="240" width="456" height="56" rx="10" fill="#1A1E28"/><rect x="696.5" y="240.5" width="455" height="55" rx="9.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/><circle cx="672" cy="268" r="4" fill="#11141C" stroke="#34D399" stroke-width="1.5"/><text x="716" y="264" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Extraction</text><text x="716" y="283" class="mono" font-size="12" fill="#7A8296">spaCy rules first, then a local LLM</text><text x="1132" y="273" text-anchor="end" class="mono" font-size="12" fill="#7A8296">04</text></g><g class="in" ><rect x="696" y="304" width="456" height="56" rx="10" fill="#1A1E28"/><rect x="696.5" y="304.5" width="455" height="55" rx="9.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/><circle cx="672" cy="332" r="4" fill="#34D399" stroke="#34D399" stroke-width="1.5"/><text x="716" y="328" class="sans" font-size="14" font-weight="500" fill="#EEF0F5">Minutes of meeting</text><text x="716" y="347" class="mono" font-size="12" fill="#7A8296">editable, previewed, exported to PDF</text><text x="1132" y="337" text-anchor="end" class="mono" font-size="12" fill="#7A8296">05</text></g>
+
+</svg>
