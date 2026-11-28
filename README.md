@@ -77,6 +77,8 @@ const rahul = {
 
 ## On track
 
+<img src="https://raw.githubusercontent.com/Thatblazerguy/Thatblazerguy/output/contributions.svg" width="100%" alt="Contributions in the last year, longest streak, current streak and best day" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thatblazerguy/Thatblazerguy/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thatblazerguy/Thatblazerguy/output/github-snake.svg" />
