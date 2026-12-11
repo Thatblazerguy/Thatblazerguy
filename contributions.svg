@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="216 contributions in the last year">
+<title>216 contributions in the last year</title>
+<style>.sans { font-family: Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: 'Geist Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }</style>
+<rect width="1200" height="168" rx="20" fill="#11141C"/>
+<rect x=".5" y=".5" width="1199" height="167" rx="19.5" fill="none" stroke="#EEF0F5" stroke-opacity=".08"/>
+<text x="54" y="112" class="mono" font-size="56" font-weight="500" letter-spacing="-1.5" fill="#EEF0F5">216</text>
+<text x="56" y="140" class="sans" font-size="14" fill="#A3A9B8">contributions in the last year</text>
+<text x="56" y="56" class="sans" font-size="13" fill="#7A8296">Dec 7, 2025 to Dec 11, 2026</text>
+<line x1="600.5" y1="40" x2="600.5" y2="128" stroke="#EEF0F5" stroke-opacity=".08"/>
+<text x="640" y="56" class="sans" font-size="13" fill="#7A8296">Longest streak</text><text x="640" y="100" class="mono" font-size="28" font-weight="500" fill="#EEF0F5">5 days</text><text x="816" y="56" class="sans" font-size="13" fill="#7A8296">Current streak</text><text x="816" y="100" class="mono" font-size="28" font-weight="500" fill="#EEF0F5">0 days</text><text x="992" y="56" class="sans" font-size="13" fill="#7A8296">Best day</text><text x="992" y="100" class="mono" font-size="28" font-weight="500" fill="#EEF0F5">29</text><text x="992" y="124" class="sans" font-size="13" fill="#7A8296">Jun 5</text>
+</svg>
